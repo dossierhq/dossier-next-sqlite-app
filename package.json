@@ -24,7 +24,7 @@
     "@dossierhq/server": "~0.7.21",
     "better-sqlite3": "^13.2.0",
     "leaflet": "~1.9.4",
-    "next": "16.4.5",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -35,7 +35,7 @@
     "@types/better-sqlite3": "^9.6.0",
     "@types/react": "19.3.3",
     "eslint": "~10.16.0",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "prettier": "3.10.1",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
